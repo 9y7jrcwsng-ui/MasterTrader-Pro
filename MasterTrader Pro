@@ -1,0 +1,1241 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MasterTrader Pro | Complete Trading Education from Beginner to Professional</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        mono: ['JetBrains Mono', 'monospace'],
+                    },
+                    colors: {
+                        primary: {
+                            50: '#f0f9ff',
+                            100: '#e0f2fe',
+                            500: '#0ea5e9',
+                            600: '#0284c7',
+                            700: '#0369a1',
+                            900: '#0c4a6e',
+                        },
+                        success: '#10b981',
+                        danger: '#ef4444',
+                        warning: '#f59e0b',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .gradient-text {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .chart-container {
+            background: linear-gradient(145deg, #1e293b 0%, #0f172a 100%);
+        }
+        .pattern-card {
+            transition: all 0.3s ease;
+        }
+        .pattern-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 40px -15px rgba(0, 0, 0, 0.3);
+        }
+        .sticky-nav {
+            backdrop-filter: blur(12px);
+            background: rgba(15, 23, 42, 0.9);
+        }
+        .skill-badge {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        }
+        .example-box {
+            border-left: 4px solid #0ea5e9;
+        }
+        .warning-box {
+            border-left: 4px solid #f59e0b;
+        }
+        .danger-box {
+            border-left: 4px solid #ef4444;
+        }
+        .success-box {
+            border-left: 4px solid #10b981;
+        }
+        html {
+            scroll-behavior: smooth;
+        }
+        .section-divider {
+            height: 2px;
+            background: linear-gradient(90deg, transparent, #0ea5e9, transparent);
+        }
+    </style>
+</head>
+<body class="bg-slate-50 dark:bg-slate-900 text-slate-800 dark:text-slate-200 font-sans transition-colors duration-300">
+
+    <!-- Navigation -->
+    <nav class="sticky-nav fixed w-full z-50 border-b border-slate-700/50 top-0">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16 items-center">
+                <div class="flex items-center gap-3">
+                    <div class="w-10 h-10 bg-gradient-to-br from-blue-500 to-purple-600 rounded-xl flex items-center justify-center shadow-lg">
+                        <i class="fa-solid fa-chart-line text-white text-xl"></i>
+                    </div>
+                    <span class="text-xl font-bold bg-gradient-to-r from-blue-400 to-purple-400 bg-clip-text text-transparent">
+                        MasterTrader Pro
+                    </span>
+                </div>
+                
+                <div class="hidden md:flex space-x-8">
+                    <a href="#beginner" class="text-sm font-medium hover:text-blue-400 transition-colors">Beginner</a>
+                    <a href="#intermediate" class="text-sm font-medium hover:text-blue-400 transition-colors">Intermediate</a>
+                    <a href="#advanced" class="text-sm font-medium hover:text-blue-400 transition-colors">Advanced</a>
+                    <a href="#professional" class="text-sm font-medium hover:text-blue-400 transition-colors">Professional</a>
+                    <a href="#psychology" class="text-sm font-medium hover:text-blue-400 transition-colors">Psychology</a>
+                </div>
+
+                <button onclick="document.documentElement.classList.toggle('dark')" class="p-2 rounded-lg bg-slate-800 dark:bg-slate-700 hover:bg-slate-700 dark:hover:bg-slate-600 transition-colors">
+                    <i class="fa-solid fa-moon dark:hidden text-slate-400"></i>
+                    <i class="fa-solid fa-sun hidden dark:block text-yellow-400"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="pt-32 pb-20 px-4 sm:px-6 lg:px-8 bg-gradient-to-b from-slate-900 to-slate-800 text-white relative overflow-hidden">
+        <div class="absolute inset-0 opacity-10">
+            <div class="absolute inset-0" style="background-image: radial-gradient(circle at 2px 2px, white 1px, transparent 0); background-size: 40px 40px;"></div>
+        </div>
+        
+        <div class="max-w-5xl mx-auto text-center relative z-10">
+            <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-blue-500/10 border border-blue-500/20 text-blue-400 text-sm font-medium mb-6">
+                <span class="w-2 h-2 rounded-full bg-blue-400 animate-pulse"></span>
+                Complete Trading Education Platform
+            </div>
+            <h1 class="text-5xl md:text-7xl font-bold mb-6 leading-tight">
+                Master the Markets with <span class="gradient-text">Precision</span>
+            </h1>
+            <p class="text-xl text-slate-400 mb-10 max-w-3xl mx-auto leading-relaxed">
+                From your first candlestick to advanced institutional strategies. 
+                Comprehensive, visual, and research-backed trading education for every skill level.
+            </p>
+            
+            <div class="flex flex-wrap justify-center gap-4">
+                <a href="#beginner" class="px-8 py-4 bg-blue-600 hover:bg-blue-700 rounded-xl font-semibold transition-all transform hover:scale-105 shadow-lg shadow-blue-600/25">
+                    Start Learning
+                </a>
+                <a href="#professional" class="px-8 py-4 bg-slate-700 hover:bg-slate-600 rounded-xl font-semibold transition-all border border-slate-600">
+                    Advanced Strategies
+                </a>
+            </div>
+
+            <div class="mt-16 grid grid-cols-2 md:grid-cols-4 gap-8 max-w-3xl mx-auto text-center">
+                <div>
+                    <div class="text-3xl font-bold text-blue-400">50+</div>
+                    <div class="text-sm text-slate-500">Chart Patterns</div>
+                </div>
+                <div>
+                    <div class="text-3xl font-bold text-purple-400">4</div>
+                    <div class="text-sm text-slate-500">Skill Levels</div>
+                </div>
+                <div>
+                    <div class="text-3xl font-bold text-emerald-400">100%</div>
+                    <div class="text-sm text-slate-500">Visual Learning</div>
+                </div>
+                <div>
+                    <div class="text-3xl font-bold text-orange-400">24/7</div>
+                    <div class="text-sm text-slate-500">Updated Content</div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- BEGINNER SECTION -->
+    <section id="beginner" class="py-20 px-4 sm:px-6 lg:px-8 bg-white dark:bg-slate-900">
+        <div class="max-w-7xl mx-auto">
+            <div class="flex items-center gap-4 mb-12">
+                <div class="skill-badge text-white px-4 py-2 rounded-lg font-bold text-sm">LEVEL 1</div>
+                <h2 class="text-4xl font-bold text-slate-900 dark:text-white">Beginner Foundation</h2>
+            </div>
+
+            <!-- Support & Resistance -->
+            <div class="mb-20">
+                <h3 class="text-2xl font-bold mb-6 flex items-center gap-3">
+                    <i class="fa-solid fa-layer-group text-blue-500"></i>
+                    Support & Resistance Zones
+                </h3>
+                
+                <div class="grid lg:grid-cols-2 gap-8 items-start">
+                    <div class="space-y-4">
+                        <p class="text-slate-600 dark:text-slate-400 leading-relaxed">
+                            <strong class="text-slate-900 dark:text-white">Support</strong> is a price level where buying pressure overcomes selling pressure, causing price to bounce upward. 
+                            <strong class="text-slate-900 dark:text-white">Resistance</strong> is where selling pressure overcomes buying pressure, causing price to reject downward.
+                        </p>
+                        
+                        <div class="example-box bg-blue-50 dark:bg-blue-900/20 p-6 rounded-r-xl">
+                            <h4 class="font-bold text-blue-900 dark:text-blue-300 mb-2">How to Identify:</h4>
+                            <ul class="space-y-2 text-sm text-slate-700 dark:text-slate-300">
+                                <li class="flex items-start gap-2">
+                                    <i class="fa-solid fa-check text-blue-500 mt-1"></i>
+                                    Look for areas where price reversed multiple times
+                                </li>
+                                <li class="flex items-start gap-2">
+                                    <i class="fa-solid fa-check text-blue-500 mt-1"></i>
+                                    Previous resistance becomes support (and vice versa)
+                                </li>
+                                <li class="flex items-start gap-2">
+                                    <i class="fa-solid fa-check text-blue-500 mt-1"></i>
+                                    Round numbers (psychological levels) often act as S/R
+                                </li>
+                            </ul>
+                        </div>
+
+                        <div class="warning-box bg-amber-50 dark:bg-amber-900/20 p-6 rounded-r-xl mt-4">
+                            <h4 class="font-bold text-amber-900 dark:text-amber-300 mb-2">
+                                <i class="fa-solid fa-triangle-exclamation mr-2"></i>Common Mistake
+                            </h4>
+                            <p class="text-sm text-slate-700 dark:text-slate-300">
+                                Don't treat S/R as exact lines. They're <strong>zones</strong>. Price often pierces slightly above/below before reversing (fakeout).
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="pattern-card bg-slate-100 dark:bg-slate-800 rounded-2xl p-4 shadow-xl">
+                        <img src="https://kimi-web-img.moonshot.cn/img/priceaction.com/302e51c501fbebdcc0f5f42a682874c7ad630d0e.png" 
+                             alt="Support and Resistance Zones Chart Example" 
+                             class="w-full rounded-lg shadow-lg">
+                        <p class="text-center text-sm text-slate-500 mt-3 font-medium">
+                            Figure 1.1: Support level holding with multiple bounces; Resistance turning into support after breakout
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Candlestick Patterns -->
+            <div class="mb-20">
+                <h3 class="text-2xl font-bold mb-6 flex items-center gap-3">
+                    <i class="fa-solid fa-fire text-orange-500"></i>
+                    Essential Candlestick Patterns
+                </h3>
+
+                <div class="grid md:grid-cols-2 gap-8 mb-8">
+                    <!-- Hammer -->
+                    <div class="bg-slate-50 dark:bg-slate-800 rounded-2xl p-6 shadow-lg">
+                        <div class="flex justify-between items-start mb-4">
+                            <div>
+                                <h4 class="text-xl font-bold text-green-600 dark:text-green-400">Hammer Pattern</h4>
+                                <span class="text-xs font-semibold bg-green-100 dark:bg-green-900 text-green-800 dark:text-green-200 px-2 py-1 rounded">Bullish Reversal</span>
+                            </div>
+                            <i class="fa-solid fa-hammer text-2xl text-slate-400"></i>
+                        </div>
+                        <p class="text-sm text-slate-600 dark:text-slate-400 mb-4">
+                            Forms at the bottom of downtrends. Small body at top, long lower shadow (at least 2x body), little/no upper shadow. Shows rejection of lower prices.
+                        </p>
+                        <div class="bg-white dark:bg-slate-900 rounded-xl p-3 shadow-inner">
+                            <img src="https://kimi-web-img.moonshot.cn/img/cdn.litemarkets.com/45e47d590f7abc7f3511d6ff05e61f4254c4c3e7.jpg" 
+                                 alt="Hammer Candlestick Pattern Chart Example" 
+                                 class="w-full rounded-lg">
+                        </div>
+                        <p class="text-xs text-slate-500 mt-2 text-center">Figure 1.2: Hammer pattern at downtrend bottom with subsequent reversal</p>
+                    </div>
+
+                    <!-- Shooting Star -->
+                    <div class="bg-slate-50 dark:bg-slate-800 rounded-2xl p-6 shadow-lg">
+                        <div class="flex justify-between items-start mb-4">
+                            <div>
+                                <h4 class="text-xl font-bold text-red-600 dark:text-red-400">Shooting Star</h4>
+                                <span class="text-xs font-semibold bg-red-100 dark:bg-red-900 text-red-800 dark:text-red-200 px-2 py-1 rounded">Bearish Reversal</span>
+                            </div>
+                            <i class="fa-solid fa-star text-2xl text-slate-400"></i>
+                        </div>
+                        <p class="text-sm text-slate-600 dark:text-slate-400 mb-4">
+                            Appears at top of uptrends. Small body at bottom, long upper shadow (at least 2x body), little/no lower shadow. Signals buyer exhaustion.
+                        </p>
+                        <div class="bg-white dark:bg-slate-900 rounded-xl p-3 shadow-inner">
+                            <img src="https://kimi-web-img.moonshot.cn/img/appreciatewealth.com/de20ddabb84cadfc19fc12f25c918496a358c152.png" 
+                                 alt="Shooting Star Candlestick Pattern" 
+                                 class="w-full rounded-lg">
+                        </div>
+                        <p class="text-xs text-slate-500 mt-2 text-center">Figure 1.3: Shooting star rejecting higher prices, trend reversal follows</p>
+                    </div>
+                </div>
+
+                <!-- Engulfing Patterns -->
+                <div class="bg-gradient-to-r from-slate-50 to-slate-100 dark:from-slate-800 dark:to-slate-700 rounded-2xl p-8 shadow-lg">
+                    <h4 class="text-xl font-bold mb-4">Engulfing Patterns</h4>
+                    <div class="grid md:grid-cols-2 gap-8 items-center">
+                        <div>
+                            <p class="text-slate-600 dark:text-slate-300 mb-4">
+                                A two-candle pattern where the second candle completely "engulfs" the body of the first. 
+                                <strong>Bullish Engulfing:</strong> Green candle engulfs red candle at bottom of downtrend.
+                                <strong>Bearish Engulfing:</strong> Red candle engulfs green candle at top of uptrend.
+                            </p>
+                            <div class="space-y-2 text-sm">
+                                <div class="flex items-center gap-2 text-green-600 dark:text-green-400">
+                                    <i class="fa-solid fa-arrow-up"></i>
+                                    <span>Bullish: Strong buying pressure overwhelming sellers</span>
+                                </div>
+                                <div class="flex items-center gap-2 text-red-600 dark:text-red-400">
+                                    <i class="fa-solid fa-arrow-down"></i>
+                                    <span>Bearish: Strong selling pressure overwhelming buyers</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="bg-white dark:bg-slate-900 rounded-xl p-4 shadow-inner">
+                            <img src="https://kimi-web-img.moonshot.cn/img/tradeciety.com/9336b5bbb13fa00f01a84c8ef719c24293902ee2.png" 
+                                 alt="Bullish Engulfing Pattern Strong vs Weak" 
+                                 class="w-full rounded-lg">
+                            <p class="text-xs text-slate-500 mt-2 text-center">Figure 1.4: Strong vs Weak Bullish Engulfing patterns</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Trend Basics -->
+            <div class="mb-20">
+                <h3 class="text-2xl font-bold mb-6 flex items-center gap-3">
+                    <i class="fa-solid fa-arrow-trend-up text-blue-500"></i>
+                    Understanding Trends & Channels
+                </h3>
+                
+                <div class="grid lg:grid-cols-3 gap-6">
+                    <div class="lg:col-span-2 space-y-4">
+                        <p class="text-slate-600 dark:text-slate-400">
+                            Markets move in trends: <strong>Uptrend</strong> (higher highs, higher lows), <strong>Downtrend</strong> (lower highs, lower lows), and <strong>Sideways/Range</strong> (consolidation).
+                        </p>
+                        
+                        <div class="bg-slate-50 dark:bg-slate-800 p-6 rounded-xl">
+                            <h4 class="font-bold mb-3">Trend Channel Strategy:</h4>
+                            <ol class="space-y-2 text-sm text-slate-700 dark:text-slate-300 list-decimal list-inside">
+                                <li>Draw trendline connecting swing lows (uptrend) or highs (downtrend)</li>
+                                <li>Draw parallel channel line connecting opposite swings</li>
+                                <li><strong>Buy</strong> near lower channel (support) in uptrends</li>
+                                <li><strong>Sell</strong> near upper channel (resistance) in downtrends</li>
+                                <li>Breakout above/below channel signals trend acceleration</li>
+                            </ol>
+                        </div>
+                    </div>
+                    
+                    <div class="pattern-card bg-white dark:bg-slate-800 rounded-2xl p-4 shadow-xl">
+                        <img src="https://kimi-web-img.moonshot.cn/img/bpcdn.co/cf74f1a10bfb538a9368fe103eced2f1c8ce869f.png" 
+                             alt="Trend Channel with Parallel Lines" 
+                             class="w-full rounded-lg">
+                        <p class="text-xs text-slate-500 mt-2 text-center">Figure 1.5: Parallel trend channel showing support and resistance boundaries</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="section-divider max-w-4xl mx-auto"></div>
+
+    <!-- INTERMEDIATE SECTION -->
+    <section id="intermediate" class="py-20 px-4 sm:px-6 lg:px-8 bg-slate-50 dark:bg-slate-800/50">
+        <div class="max-w-7xl mx-auto">
+            <div class="flex items-center gap-4 mb-12">
+                <div class="skill-badge text-white px-4 py-2 rounded-lg font-bold text-sm">LEVEL 2</div>
+                <h2 class="text-4xl font-bold text-slate-900 dark:text-white">Intermediate Technical Analysis</h2>
+            </div>
+
+            <!-- Chart Patterns -->
+            <div class="mb-20">
+                <h3 class="text-2xl font-bold mb-8 flex items-center gap-3">
+                    <i class="fa-solid fa-shapes text-purple-500"></i>
+                    Classic Chart Patterns
+                </h3>
+
+                <div class="grid lg:grid-cols-2 gap-8 mb-12">
+                    <!-- Head and Shoulders -->
+                    <div class="bg-white dark:bg-slate-800 rounded-2xl p-6 shadow-lg border border-slate-200 dark:border-slate-700">
+                        <h4 class="text-xl font-bold mb-3 text-red-600 dark:text-red-400">Head & Shoulders (Reversal)</h4>
+                        <p class="text-sm text-slate-600 dark:text-slate-400 mb-4">
+                            Most reliable reversal pattern. Three peaks: left shoulder, higher head, right shoulder. 
+                            <strong>Neckline</strong> connects the lows. Break below neckline = sell signal. Target = distance from head to neckline projected downward.
+                        </p>
+                        <div class="bg-slate-100 dark:bg-slate-900 rounded-xl p-3">
+                            <img src="https://kimi-web-img.moonshot.cn/img/www.investopedia.com/965cf1cc50eb81a42b9707c8ffb773f1a720f95e.jpg" 
+                                 alt="Head and Shoulders Pattern Chart" 
+                                 class="w-full rounded-lg">
+                        </div>
+                        <p class="text-xs text-slate-500 mt-2 text-center">Figure 2.1: Classic Head & Shoulders top formation with neckline breakdown</p>
+                    </div>
+
+                    <!-- Triangles -->
+                    <div class="bg-white dark:bg-slate-800 rounded-2xl p-6 shadow-lg border border-slate-200 dark:border-slate-700">
+                        <h4 class="text-xl font-bold mb-3 text-blue-600 dark:text-blue-400">Triangle Patterns (Continuation)</h4>
+                        <div class="space-y-4">
+                            <div>
+                                <h5 class="font-semibold text-sm text-slate-900 dark:text-white">Ascending Triangle</h5>
+                                <p class="text-xs text-slate-600 dark:text-slate-400">Flat top resistance, rising support. Bullish breakout expected.</p>
+                                <img src="https://kimi-web-img.moonshot.cn/img/centerpointsecurities.com/64179e61694851658e72ec21aad5ffc28d4b830d.png" 
+                                     alt="Ascending Triangle Breakout Pattern" 
+                                     class="w-full rounded-lg mt-2 bg-white">
+                            </div>
+                            <div>
+                                <h5 class="font-semibold text-sm text-slate-900 dark:text-white mt-4">Descending Triangle</h5>
+                                <p class="text-xs text-slate-600 dark:text-slate-400">Flat bottom support, descending resistance. Bearish breakdown expected.</p>
+                                <img src="https://kimi-web-img.moonshot.cn/img/cdn.corporatefinanceinstitute.com/e4861e07fbfd8eee0b7a88dbe0b9a96e72a59255.png" 
+                                     alt="Descending Triangle Breakdown Pattern" 
+                                     class="w-full rounded-lg mt-2 bg-white">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Double Tops/Bottoms -->
+                <div class="bg-white dark:bg-slate-800 rounded-2xl p-8 shadow-lg border border-slate-200 dark:border-slate-700">
+                    <div class="grid md:grid-cols-2 gap-8 items-center">
+                        <div>
+                            <h4 class="text-xl font-bold mb-4">Double Top & Double Bottom</h4>
+                            <p class="text-slate-600 dark:text-slate-400 mb-4">
+                                <strong>Double Top:</strong> Two peaks at similar resistance levels, signaling trend reversal from up to down. 
+                                <strong>Double Bottom:</strong> Two troughs at similar support levels, signaling reversal from down to up.
+                            </p>
+                            <div class="success-box bg-green-50 dark:bg-green-900/20 p-4 rounded-r-xl">
+                                <p class="text-sm text-green-800 dark:text-green-300">
+                                    <strong>Entry Trigger:</strong> Wait for break of the middle "valley" (for double top) or "peak" (for double bottom) to confirm pattern.
+                                </p>
+                            </div>
+                        </div>
+                        <div>
+                            <img src="https://kimi-web-img.moonshot.cn/img/fxopen.com/c47f73312dee76ff3176fbc41e4cdc0df418395d.png" 
+                                 alt="Double Top and Double Bottom Patterns" 
+                                 class="w-full rounded-xl shadow-lg bg-white p-2">
+                            <p class="text-xs text-slate-500 mt-2 text-center">Figure 2.2: Double Bottom (left) bullish reversal; Double Top (right) bearish reversal</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Moving Averages -->
+            <div class="mb-20">
+                <h3 class="text-2xl font-bold mb-6 flex items-center gap-3">
+                    <i class="fa-solid fa-wave-square text-indigo-500"></i>
+                    Moving Average Strategies
+                </h3>
+
+                <div class="bg-white dark:bg-slate-800 rounded-2xl p-8 shadow-lg mb-8">
+                    <h4 class="text-xl font-bold mb-4">The Golden Cross & Death Cross</h4>
+                    <div class="grid md:grid-cols-2 gap-8">
+                        <div class="space-y-4">
+                            <div class="flex items-start gap-3">
+                                <div class="w-8 h-8 rounded-full bg-yellow-100 dark:bg-yellow-900 flex items-center justify-center flex-shrink-0">
+                                    <i class="fa-solid fa-cross text-yellow-600 dark:text-yellow-400 text-sm"></i>
+                                </div>
+                                <div>
+                                    <h5 class="font-bold text-slate-900 dark:text-white">Golden Cross (Bullish)</h5>
+                                    <p class="text-sm text-slate-600 dark:text-slate-400">50-day SMA crosses above 200-day SMA. Signals long-term bullish momentum shift. Used by institutions for macro trend bias.</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start gap-3">
+                                <div class="w-8 h-8 rounded-full bg-gray-100 dark:bg-gray-700 flex items-center justify-center flex-shrink-0">
+                                    <i class="fa-solid fa-skull text-gray-600 dark:text-gray-400 text-sm"></i>
+                                </div>
+                                <div>
+                                    <h5 class="font-bold text-slate-900 dark:text-white">Death Cross (Bearish)</h5>
+                                    <p class="text-sm text-slate-600 dark:text-slate-400">50-day SMA crosses below 200-day SMA. Signals long-term bearish momentum. Often precedes major market corrections.</p>
+                                </div>
+                            </div>
+                            
+                            <div class="warning-box bg-amber-50 dark:bg-amber-900/20 p-4 rounded-r-xl mt-4">
+                                <p class="text-xs text-amber-800 dark:text-amber-300">
+                                    <strong>Lag Warning:</strong> These are lagging indicators. In choppy markets, they produce whipsaws. Always confirm with price action.
+                                </p>
+                            </div>
+                        </div>
+                        <div class="bg-slate-100 dark:bg-slate-900 rounded-xl p-4">
+                            <img src="https://kimi-web-img.moonshot.cn/img/www.investopedia.com/e78a58255d4e3e3b9977b17ea1727d63fd485d70.jpg" 
+                                 alt="Golden Cross and Death Cross Moving Averages" 
+                                 class="w-full rounded-lg">
+                            <p class="text-xs text-slate-500 mt-2 text-center">Figure 2.3: 50-day crossing above 200-day (Golden Cross) signaling bull run</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- EMA Strategy -->
+                <div class="grid md:grid-cols-3 gap-6">
+                    <div class="md:col-span-2 bg-slate-100 dark:bg-slate-800/50 rounded-2xl p-6">
+                        <h4 class="font-bold mb-3">EMA Crossover Strategy (20/50)</h4>
+                        <p class="text-sm text-slate-600 dark:text-slate-400 mb-4">
+                            For faster signals, use Exponential Moving Averages (EMAs) which weight recent prices more heavily.
+                        </p>
+                        <ul class="space-y-2 text-sm">
+                            <li class="flex items-center gap-2">
+                                <span class="w-2 h-2 bg-green-500 rounded-full"></span>
+                                <strong>Buy:</strong> 20 EMA crosses above 50 EMA + price above both
+                            </li>
+                            <li class="flex items-center gap-2">
+                                <span class="w-2 h-2 bg-red-500 rounded-full"></span>
+                                <strong>Sell:</strong> 20 EMA crosses below 50 EMA + price below both
+                            </li>
+                            <li class="flex items-center gap-2">
+                                <span class="w-2 h-2 bg-blue-500 rounded-full"></span>
+                                <strong>Trend Filter:</strong> Only take longs when 50 EMA > 200 EMA
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="bg-white dark:bg-slate-800 rounded-2xl p-4 shadow-lg">
+                        <img src="https://kimi-web-img.moonshot.cn/img/trendspider.com/9cb225f032f381b0defebb7036d17ee508c9ec33.jpg" 
+                             alt="Flag Patterns Bull and Bear" 
+                             class="w-full rounded-lg mb-2">
+                        <p class="text-xs text-slate-500 text-center">Continuation Patterns</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Fibonacci -->
+            <div class="mb-20">
+                <h3 class="text-2xl font-bold mb-6 flex items-center gap-3">
+                    <i class="fa-solid fa-percent text-pink-500"></i>
+                    Fibonacci Retracement
+                </h3>
+                
+                <div class="bg-white dark:bg-slate-800 rounded-2xl p-8 shadow-lg border border-slate-200 dark:border-slate-700">
+                    <div class="grid lg:grid-cols-2 gap-8 items-center">
+                        <div>
+                            <p class="text-slate-600 dark:text-slate-400 mb-4">
+                                Fibonacci retracements identify potential support/resistance levels during pullbacks. 
+                                Key levels: <strong>23.6%, 38.2%, 50%, 61.8%, 78.6%</strong>.
+                            </p>
+                            
+                            <div class="space-y-3 mb-6">
+                                <div class="flex justify-between items-center p-3 bg-slate-50 dark:bg-slate-900 rounded-lg">
+                                    <span class="font-mono font-bold text-blue-600">61.8%</span>
+                                    <span class="text-sm text-slate-600 dark:text-slate-400">"Golden Ratio" - Strongest support</span>
+                                </div>
+                                <div class="flex justify-between items-center p-3 bg-slate-50 dark:bg-slate-900 rounded-lg">
+                                    <span class="font-mono font-bold text-purple-600">38.2%</span>
+                                    <span class="text-sm text-slate-600 dark:text-slate-400">Shallow pullback - Strong trend</span>
+                                </div>
+                                <div class="flex justify-between items-center p-3 bg-slate-50 dark:bg-slate-900 rounded-lg">
+                                    <span class="font-mono font-bold text-orange-600">50%</span>
+                                    <span class="text-sm text-slate-600 dark:text-slate-400">Psychological midpoint</span>
+                                </div>
+                            </div>
+
+                            <div class="example-box bg-blue-50 dark:bg-blue-900/20 p-4 rounded-r-xl">
+                                <h5 class="font-bold text-blue-900 dark:text-blue-300 text-sm mb-1">How to Draw:</h5>
+                                <p class="text-xs text-slate-700 dark:text-slate-300">
+                                    Click swing low, drag to swing high (for uptrends). Tool auto-calculates levels. Look for confluence with S/R zones.
+                                </p>
+                            </div>
+                        </div>
+                        
+                        <div>
+                            <img src="https://kimi-web-img.moonshot.cn/img/alchemymarkets.com/04942fc4c6c15578a507dfa00107eb4808ad1bdb.jpeg" 
+                                 alt="Fibonacci Retracement Levels Chart" 
+                                 class="w-full rounded-xl shadow-lg">
+                            <p class="text-xs text-slate-500 mt-2 text-center">Figure 2.4: Price retracing to 61.8% Fib level before continuing uptrend</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="section-divider max-w-4xl mx-auto"></div>
+
+    <!-- ADVANCED SECTION -->
+    <section id="advanced" class="py-20 px-4 sm:px-6 lg:px-8 bg-white dark:bg-slate-900">
+        <div class="max-w-7xl mx-auto">
+            <div class="flex items-center gap-4 mb-12">
+                <div class="skill-badge text-white px-4 py-2 rounded-lg font-bold text-sm">LEVEL 3</div>
+                <h2 class="text-4xl font-bold text-slate-900 dark:text-white">Advanced Indicators & Divergence</h2>
+            </div>
+
+            <!-- RSI Divergence -->
+            <div class="mb-20">
+                <h3 class="text-2xl font-bold mb-6 flex items-center gap-3">
+                    <i class="fa-solid fa-wave-square text-cyan-500"></i>
+                    RSI Divergence Trading
+                </h3>
+
+                <div class="grid lg:grid-cols-2 gap-8 mb-8">
+                    <div class="space-y-6">
+                        <p class="text-slate-600 dark:text-slate-400">
+                            <strong>Divergence</strong> occurs when price moves opposite to an indicator. It's a powerful leading indicator of trend exhaustion.
+                        </p>
+
+                        <div class="bg-green-50 dark:bg-green-900/10 border border-green-200 dark:border-green-800 rounded-xl p-6">
+                            <h4 class="font-bold text-green-800 dark:text-green-400 mb-2 flex items-center gap-2">
+                                <i class="fa-solid fa-arrow-trend-up"></i> Bullish Divergence
+                            </h4>
+                            <p class="text-sm text-slate-700 dark:text-slate-300 mb-2">
+                                Price makes <strong>lower low</strong>, but RSI makes <strong>higher low</strong>.
+                            </p>
+                            <p class="text-xs text-slate-600 dark:text-slate-400">
+                                Indicates weakening selling pressure. Look for entry when RSI breaks above 30 or trendline break.
+                            </p>
+                        </div>
+
+                        <div class="bg-red-50 dark:bg-red-900/10 border border-red-200 dark:border-red-800 rounded-xl p-6">
+                            <h4 class="font-bold text-red-800 dark:text-red-400 mb-2 flex items-center gap-2">
+                                <i class="fa-solid fa-arrow-trend-down"></i> Bearish Divergence
+                            </h4>
+                            <p class="text-sm text-slate-700 dark:text-slate-300 mb-2">
+                                Price makes <strong>higher high</strong>, but RSI makes <strong>lower high</strong>.
+                            </p>
+                            <p class="text-xs text-slate-600 dark:text-slate-400">
+                                Indicates weakening buying pressure. Look for short entry when RSI drops below 70 or support break.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="space-y-4">
+                        <div class="bg-slate-100 dark:bg-slate-800 rounded-2xl p-4 shadow-lg">
+                            <img src="https://kimi-web-img.moonshot.cn/img/alchemymarkets.com/3691db0d382e77ae9fd96d5ef74ca37003f72916.jpg" 
+                                 alt="RSI Divergence Cheat Sheet Regular and Hidden" 
+                                 class="w-full rounded-lg">
+                            <p class="text-xs text-slate-500 mt-2 text-center">Figure 3.1: Regular vs Hidden divergence patterns</p>
+                        </div>
+                        
+                        <div class="bg-slate-100 dark:bg-slate-800 rounded-2xl p-4 shadow-lg">
+                            <img src="https://kimi-web-img.moonshot.cn/img/www.thewolfofallstreets.io/1a0891c9da9dab9a0adc63a97bce293ffe73e611.jpg" 
+                                 alt="RSI Divergence Types Detailed" 
+                                 class="w-full rounded-lg">
+                            <p class="text-xs text-slate-500 mt-2 text-center">Figure 3.2: Comprehensive divergence classification</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- MACD -->
+            <div class="mb-20">
+                <h3 class="text-2xl font-bold mb-6 flex items-center gap-3">
+                    <i class="fa-solid fa-chart-bar text-blue-600"></i>
+                    MACD Advanced Strategies
+                </h3>
+
+                <div class="bg-slate-50 dark:bg-slate-800/50 rounded-2xl p-8 shadow-lg">
+                    <div class="grid md:grid-cols-2 gap-8 items-center">
+                        <div>
+                            <h4 class="text-lg font-bold mb-3">MACD Components:</h4>
+                            <ul class="space-y-3 text-sm text-slate-700 dark:text-slate-300 mb-6">
+                                <li class="flex items-start gap-3">
+                                    <span class="w-2 h-2 bg-blue-500 rounded-full mt-2"></span>
+                                    <div>
+                                        <strong>MACD Line:</strong> 12 EMA - 26 EMA (Fast)
+                                    </div>
+                                </li>
+                                <li class="flex items-start gap-3">
+                                    <span class="w-2 h-2 bg-orange-500 rounded-full mt-2"></span>
+                                    <div>
+                                        <strong>Signal Line:</strong> 9 EMA of MACD Line (Slow)
+                                    </div>
+                                </li>
+                                <li class="flex items-start gap-3">
+                                    <span class="w-2 h-2 bg-slate-400 rounded-full mt-2"></span>
+                                    <div>
+                                        <strong>Histogram:</strong> MACD Line - Signal Line (Momentum)
+                                    </div>
+                                </li>
+                            </ul>
+
+                            <div class="space-y-2 text-sm">
+                                <div class="p-3 bg-white dark:bg-slate-900 rounded-lg border-l-4 border-green-500">
+                                    <strong>Bullish Signal:</strong> MACD crosses above Signal Line + Histogram turns positive
+                                </div>
+                                <div class="p-3 bg-white dark:bg-slate-900 rounded-lg border-l-4 border-red-500">
+                                    <strong>Bearish Signal:</strong> MACD crosses below Signal Line + Histogram turns negative
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="bg-white dark:bg-slate-900 rounded-xl p-4 shadow-inner">
+                            <img src="https://kimi-web-img.moonshot.cn/img/altfins.com/06836946039314c9b64c25e295daa251f46c4c7e.jpg" 
+                                 alt="MACD Signal Line Crossover with Histogram" 
+                                 class="w-full rounded-lg">
+                            <p class="text-xs text-slate-500 mt-2 text-center">Figure 3.3: MACD line crossing signal line with histogram confirmation</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Volume Analysis -->
+            <div class="mb-20">
+                <h3 class="text-2xl font-bold mb-6 flex items-center gap-3">
+                    <i class="fa-solid fa-chart-column text-purple-500"></i>
+                    Volume Profile & Breakout Confirmation
+                </h3>
+
+                <div class="grid lg:grid-cols-2 gap-8">
+                    <div class="bg-white dark:bg-slate-800 rounded-2xl p-6 shadow-lg border border-slate-200 dark:border-slate-700">
+                        <h4 class="font-bold mb-3">Volume Confirmation Rules</h4>
+                        <div class="space-y-4 text-sm">
+                            <div class="flex items-start gap-3 p-3 bg-green-50 dark:bg-green-900/20 rounded-lg">
+                                <i class="fa-solid fa-check-circle text-green-600 mt-1"></i>
+                                <div>
+                                    <strong class="text-green-800 dark:text-green-400">Valid Breakout:</strong>
+                                    <p class="text-slate-600 dark:text-slate-400">Price breaks resistance with volume > 150% of 20-day average</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start gap-3 p-3 bg-red-50 dark:bg-red-900/20 rounded-lg">
+                                <i class="fa-solid fa-times-circle text-red-600 mt-1"></i>
+                                <div>
+                                    <strong class="text-red-800 dark:text-red-400">Fakeout/Bull Trap:</strong>
+                                    <p class="text-slate-600 dark:text-slate-400">Price breaks resistance but volume is below average (weak participation)</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="mt-6">
+                            <img src="https://kimi-web-img.moonshot.cn/img/tradeciety.com/dc8c9d30cd63f740922eace258780af370ceb748.png" 
+                                 alt="Breakout Trading with Volume Confirmation" 
+                                 class="w-full rounded-lg shadow-md">
+                            <p class="text-xs text-slate-500 mt-2 text-center">Figure 3.4: High volume confirming valid breakout vs low volume fakeout</p>
+                        </div>
+                    </div>
+
+                    <div class="bg-white dark:bg-slate-800 rounded-2xl p-6 shadow-lg border border-slate-200 dark:border-slate-700">
+                        <h4 class="font-bold mb-3">Volume Profile Concepts</h4>
+                        <p class="text-sm text-slate-600 dark:text-slate-400 mb-4">
+                            Volume Profile shows traded volume at specific price levels over time, revealing where significant trading activity occurred.
+                        </p>
+                        
+                        <ul class="space-y-3 text-sm mb-6">
+                            <li class="flex items-center gap-2">
+                                <span class="px-2 py-1 bg-blue-100 dark:bg-blue-900 text-blue-800 dark:text-blue-200 rounded text-xs font-bold">POC</span>
+                                <span class="text-slate-700 dark:text-slate-300">Point of Control - Price with highest traded volume</span>
+                            </li>
+                            <li class="flex items-center gap-2">
+                                <span class="px-2 py-1 bg-purple-100 dark:bg-purple-900 text-purple-800 dark:text-purple-200 rounded text-xs font-bold">VAH</span>
+                                <span class="text-slate-700 dark:text-slate-300">Value Area High - Upper range of 70% of volume</span>
+                            </li>
+                            <li class="flex items-center gap-2">
+                                <span class="px-2 py-1 bg-orange-100 dark:bg-orange-900 text-orange-800 dark:text-orange-200 rounded text-xs font-bold">VAL</span>
+                                <span class="text-slate-700 dark:text-slate-300">Value Area Low - Lower range of 70% of volume</span>
+                            </li>
+                        </ul>
+
+                        <div class="bg-slate-100 dark:bg-slate-900 rounded-xl p-3">
+                            <img src="https://kimi-web-img.moonshot.cn/img/www.tradingsim.com/9f11bb16d1df693f3faa47ea310edc44acec23e8.png" 
+                                 alt="Volume Profile Trading Chart" 
+                                 class="w-full rounded-lg">
+                            <p class="text-xs text-slate-500 mt-2 text-center">Figure 3.5: Volume Profile histogram showing high volume nodes</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Multiple Time Frame -->
+            <div class="mb-20">
+                <h3 class="text-2xl font-bold mb-6 flex items-center gap-3">
+                    <i class="fa-solid fa-clock-rotate-left text-indigo-500"></i>
+                    Multi-Timeframe Analysis (MTA)
+                </h3>
+
+                <div class="bg-gradient-to-r from-indigo-50 to-purple-50 dark:from-indigo-900/20 dark:to-purple-900/20 rounded-2xl p-8 shadow-lg border border-indigo-200 dark:border-indigo-800">
+                    <div class="grid md:grid-cols-2 gap-8 items-center">
+                        <div>
+                            <h4 class="text-xl font-bold mb-4 text-indigo-900 dark:text-indigo-300">The Triple Screen Method</h4>
+                            <p class="text-slate-700 dark:text-slate-300 mb-6">
+                                Analyze three timeframes to align trades with the dominant trend while finding precise entries.
+                            </p>
+                            
+                            <div class="space-y-4">
+                                <div class="flex items-center gap-4 p-4 bg-white dark:bg-slate-800 rounded-xl shadow-sm">
+                                    <div class="w-12 h-12 rounded-full bg-indigo-100 dark:bg-indigo-900 flex items-center justify-center text-indigo-600 dark:text-indigo-400 font-bold">1</div>
+                                    <div>
+                                        <div class="font-bold text-slate-900 dark:text-white">Trend (Higher TF)</div>
+                                        <div class="text-xs text-slate-500">Weekly/Daily - Determine directional bias</div>
+                                    </div>
+                                </div>
+                                <div class="flex items-center gap-4 p-4 bg-white dark:bg-slate-800 rounded-xl shadow-sm">
+                                    <div class="w-12 h-12 rounded-full bg-purple-100 dark:bg-purple-900 flex items-center justify-center text-purple-600 dark:text-purple-400 font-bold">2</div>
+                                    <div>
+                                        <div class="font-bold text-slate-900 dark:text-white">Setup (Middle TF)</div>
+                                        <div class="text-xs text-slate-500">4H/Daily - Identify S/R zones, patterns</div>
+                                    </div>
+                                </div>
+                                <div class="flex items-center gap-4 p-4 bg-white dark:bg-slate-800 rounded-xl shadow-sm">
+                                    <div class="w-12 h-12 rounded-full bg-pink-100 dark:bg-pink-900 flex items-center justify-center text-pink-600 dark:text-pink-400 font-bold">3</div>
+                                    <div>
+                                        <div class="font-bold text-slate-900 dark:text-white">Entry (Lower TF)</div>
+                                        <div class="text-xs text-slate-500">1H/15m - Precise entry with tight stop</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="space-y-4">
+                            <img src="https://kimi-web-img.moonshot.cn/img/tradeciety.com/bcf1032bb7fb1b267ab08a6b70772260d038a3ba.jpg" 
+                                 alt="Multi-timeframe Analysis Approach" 
+                                 class="w-full rounded-xl shadow-lg">
+                            <img src="https://kimi-web-img.moonshot.cn/img/tradeciety.com/760c1579f3626219a81ac886a31032f386459d3b.png" 
+                                 alt="Multiple Time Frame Entry Example" 
+                                 class="w-full rounded-xl shadow-lg">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="section-divider max-w-4xl mx-auto"></div>
+
+    <!-- PROFESSIONAL SECTION -->
+    <section id="professional" class="py-20 px-4 sm:px-6 lg:px-8 bg-slate-50 dark:bg-slate-800/50">
+        <div class="max-w-7xl mx-auto">
+            <div class="flex items-center gap-4 mb-12">
+                <div class="skill-badge text-white px-4 py-2 rounded-lg font-bold text-sm">LEVEL 4</div>
+                <h2 class="text-4xl font-bold text-slate-900 dark:text-white">Professional Risk Management</h2>
+            </div>
+
+            <!-- Position Sizing -->
+            <div class="mb-20">
+                <h3 class="text-2xl font-bold mb-6 flex items-center gap-3">
+                    <i class="fa-solid fa-calculator text-emerald-500"></i>
+                    Institutional Position Sizing
+                </h3>
+
+                <div class="grid lg:grid-cols-2 gap-8 mb-12">
+                    <div class="bg-white dark:bg-slate-800 rounded-2xl p-8 shadow-lg border border-slate-200 dark:border-slate-700">
+                        <h4 class="text-xl font-bold mb-4">The 1-2% Rule</h4>
+                        <p class="text-slate-600 dark:text-slate-400 mb-6">
+                            Never risk more than 1-2% of total account equity on a single trade. This ensures survival through inevitable losing streaks.
+                        </p>
+
+                        <div class="bg-slate-100 dark:bg-slate-900 rounded-xl p-6 mb-6">
+                            <h5 class="font-bold text-sm mb-4 text-slate-900 dark:text-white">Position Size Formula:</h5>
+                            <div class="font-mono text-sm bg-white dark:bg-slate-800 p-4 rounded-lg border border-slate-300 dark:border-slate-600">
+                                <div class="mb-2">Position Size = Risk Amount ÷ Stop Distance</div>
+                                <div class="text-xs text-slate-500 mb-3">Where Risk Amount = Account Size × Risk %</div>
+                                <div class="border-t border-slate-300 dark:border-slate-600 pt-3 mt-3">
+                                    <div class="text-emerald-600 dark:text-emerald-400">Example:</div>
+                                    <div>$50,000 account, 1% risk = $500 risk</div>
+                                    <div>Entry: $100, Stop: $95 (5% stop)</div>
+                                    <div class="font-bold mt-1">Position: $500 ÷ $5 = <span class="text-emerald-600">100 shares</span></div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="danger-box bg-red-50 dark:bg-red-900/20 p-4 rounded-r-xl">
+                            <h5 class="font-bold text-red-800 dark:text-red-400 text-sm mb-1">Warning: Volatility Adjustments</h5>
+                            <p class="text-xs text-slate-700 dark:text-slate-300">
+                                For high-volatility assets (crypto, small caps), reduce position size by 50% or widen stops to avoid noise.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="space-y-6">
+                        <div class="bg-white dark:bg-slate-800 rounded-2xl p-6 shadow-lg">
+                            <img src="https://kimi-web-img.moonshot.cn/img/cdn.prod.website-files.com/0d96aca8ac55561d0d9826723a616edc86f335fa.png" 
+                                 alt="Position Sizing Risk Per Trade Table" 
+                                 class="w-full rounded-lg">
+                            <p class="text-xs text-slate-500 mt-2 text-center">Figure 4.1: Position sizing table based on account equity and risk percentage</p>
+                        </div>
+
+                        <div class="bg-emerald-50 dark:bg-emerald-900/20 rounded-xl p-6 border border-emerald-200 dark:border-emerald-800">
+                            <h5 class="font-bold text-emerald-800 dark:text-emerald-400 mb-3">Kelly Criterion (Advanced)</h5>
+                            <p class="text-sm text-slate-700 dark:text-slate-300 mb-3">
+                                Mathematical formula for optimal bet sizing based on win rate and risk/reward.
+                            </p>
+                            <div class="font-mono text-xs bg-white dark:bg-slate-900 p-3 rounded border border-emerald-300 dark:border-emerald-700">
+                                f* = (bp - q) / b
+                            </div>
+                            <p class="text-xs text-slate-500 mt-2">
+                                Where b = odds, p = win probability, q = loss probability. Use "Half Kelly" for safety.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Risk/Reward -->
+            <div class="mb-20">
+                <h3 class="text-2xl font-bold mb-6 flex items-center gap-3">
+                    <i class="fa-solid fa-scale-balanced text-blue-500"></i>
+                    Risk-to-Reward Ratios
+                </h3>
+
+                <div class="bg-white dark:bg-slate-800 rounded-2xl p-8 shadow-lg">
+                    <div class="grid md:grid-cols-3 gap-8">
+                        <div class="md:col-span-2">
+                            <p class="text-slate-600 dark:text-slate-400 mb-6">
+                                Professional traders only take trades with minimum <strong>1:2 Risk-Reward Ratio</strong> (risk $1 to make $2). 
+                                This allows profitability with win rates as low as 40%.
+                            </p>
+
+                            <div class="grid grid-cols-2 gap-4 mb-6">
+                                <div class="p-4 border-2 border-red-200 dark:border-red-800 rounded-xl bg-red-50 dark:bg-red-900/10">
+                                    <div class="text-2xl font-bold text-red-600 dark:text-red-400 mb-1">1:1</div>
+                                    <div class="text-xs text-slate-600 dark:text-slate-400">Need 60%+ win rate to profit</div>
+                                    <div class="text-xs text-red-500 mt-1">Breakeven: 50%</div>
+                                </div>
+                                <div class="p-4 border-2 border-green-200 dark:border-green-800 rounded-xl bg-green-50 dark:bg-green-900/10">
+                                    <div class="text-2xl font-bold text-green-600 dark:text-green-400 mb-1">1:3</div>
+                                    <div class="text-xs text-slate-600 dark:text-slate-400">Need 30%+ win rate to profit</div>
+                                    <div class="text-xs text-green-500 mt-1">Breakeven: 25%</div>
+                                </div>
+                            </div>
+
+                            <div class="example-box bg-blue-50 dark:bg-blue-900/20 p-4 rounded-r-xl">
+                                <h5 class="font-bold text-blue-900 dark:text-blue-300 text-sm mb-2">Setting Targets:</h5>
+                                <ul class="text-xs text-slate-700 dark:text-slate-300 space-y-1">
+                                    <li>• Use opposing support/resistance levels</li>
+                                    <li>• Fibonacci extensions (1.618, 2.618)</li>
+                                    <li>• Measured moves (pattern height projected)</li>
+                                    <li>• Trail stops using ATR or moving averages</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <div class="bg-slate-100 dark:bg-slate-900 rounded-xl p-4 flex flex-col justify-center">
+                            <div class="text-center mb-4">
+                                <div class="text-3xl font-bold text-slate-400 mb-2">R:R Calculator</div>
+                                <div class="space-y-3 text-sm">
+                                    <div>
+                                        <label class="block text-xs text-slate-500 mb-1">Entry Price</label>
+                                        <input type="number" id="calcEntry" placeholder="100" class="w-full px-3 py-2 rounded bg-white dark:bg-slate-800 border border-slate-300 dark:border-slate-600 text-center" oninput="calculateRR()">
+                                    </div>
+                                    <div>
+                                        <label class="block text-xs text-slate-500 mb-1">Stop Loss</label>
+                                        <input type="number" id="calcStop" placeholder="95" class="w-full px-3 py-2 rounded bg-white dark:bg-slate-800 border border-slate-300 dark:border-slate-600 text-center" oninput="calculateRR()">
+                                    </div>
+                                    <div>
+                                        <label class="block text-xs text-slate-500 mb-1">Take Profit</label>
+                                        <input type="number" id="calcTarget" placeholder="110" class="w-full px-3 py-2 rounded bg-white dark:bg-slate-800 border border-slate-300 dark:border-slate-600 text-center" oninput="calculateRR()">
+                                    </div>
+                                    <div class="pt-3 border-t border-slate-300 dark:border-slate-700">
+                                        <div class="text-xs text-slate-500">Risk:Reward Ratio</div>
+                                        <div id="rrResult" class="text-2xl font-bold text-slate-400">--</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Advanced Patterns -->
+            <div class="mb-20">
+                <h3 class="text-2xl font-bold mb-6 flex items-center gap-3">
+                    <i class="fa-solid fa-chess-knight text-purple-500"></i>
+                    Advanced Pattern Confluence
+                </h3>
+
+                <div class="grid md:grid-cols-2 gap-6">
+                    <div class="bg-white dark:bg-slate-800 rounded-2xl p-6 shadow-lg border border-slate-200 dark:border-slate-700">
+                        <h4 class="font-bold mb-3">The Confluence Checklist</h4>
+                        <p class="text-sm text-slate-600 dark:text-slate-400 mb-4">
+                            High-probability setups require multiple confirming factors aligning at the same price zone.
+                        </p>
+                        
+                        <div class="space-y-2">
+                            <label class="flex items-center gap-3 p-3 bg-slate-50 dark:bg-slate-900 rounded-lg cursor-pointer hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors">
+                                <input type="checkbox" class="w-4 h-4 text-blue-600 rounded">
+                                <span class="text-sm">Support/Resistance Zone</span>
+                            </label>
+                            <label class="flex items-center gap-3 p-3 bg-slate-50 dark:bg-slate-900 rounded-lg cursor-pointer hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors">
+                                <input type="checkbox" class="w-4 h-4 text-blue-600 rounded">
+                                <span class="text-sm">Fibonacci Retracement (38.2%-61.8%)</span>
+                            </label>
+                            <label class="flex items-center gap-3 p-3 bg-slate-50 dark:bg-slate-900 rounded-lg cursor-pointer hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors">
+                                <input type="checkbox" class="w-4 h-4 text-blue-600 rounded">
+                                <span class="text-sm">Candlestick Pattern (Engulfing/Pin Bar)</span>
+                            </label>
+                            <label class="flex items-center gap-3 p-3 bg-slate-50 dark:bg-slate-900 rounded-lg cursor-pointer hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors">
+                                <input type="checkbox" class="w-4 h-4 text-blue-600 rounded">
+                                <span class="text-sm">RSI Divergence or Oversold/Overbought</span>
+                            </label>
+                            <label class="flex items-center gap-3 p-3 bg-slate-50 dark:bg-slate-900 rounded-lg cursor-pointer hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors">
+                                <input type="checkbox" class="w-4 h-4 text-blue-600 rounded">
+                                <span class="text-sm">Volume Confirmation</span>
+                            </label>
+                            <label class="flex items-center gap-3 p-3 bg-slate-50 dark:bg-slate-900 rounded-lg cursor-pointer hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors">
+                                <input type="checkbox" class="w-4 h-4 text-blue-600 rounded">
+                                <span class="text-sm">Trend Alignment (Higher TF)</span>
+                            </label>
+                        </div>
+
+                        <div class="mt-4 p-3 bg-emerald-50 dark:bg-emerald-900/20 rounded-lg border border-emerald-200 dark:border-emerald-800">
+                            <div class="text-xs text-emerald-800 dark:text-emerald-400 font-bold mb-1">Score: 4+ Confluence Factors</div>
+                            <div class="text-xs text-slate-600 dark:text-slate-400">High conviction setup - Full position size</div>
+                        </div>
+                    </div>
+
+                    <div class="bg-white dark:bg-slate-800 rounded-2xl p-6 shadow-lg border border-slate-200 dark:border-slate-700">
+                        <h4 class="font-bold mb-3">Bollinger Band Squeeze</h4>
+                        <p class="text-sm text-slate-600 dark:text-slate-400 mb-4">
+                            When bands tighten (low volatility), expect explosive expansion (high volatility). The squeeze precedes major moves.
+                        </p>
+                        
+                        <div class="bg-slate-100 dark:bg-slate-900 rounded-xl p-3 mb-4">
+                            <img src="https://kimi-web-img.moonshot.cn/img/swing-trading-strategies.com/cbeba1c903937b843f9a7430bc1013ac1dcdb0db.png" 
+                                 alt="Bollinger Bands Squeeze Pattern" 
+                                 class="w-full rounded-lg">
+                        </div>
+                        
+                        <div class="space-y-2 text-xs">
+                            <div class="flex justify-between items-center p-2 bg-slate-50 dark:bg-slate-900 rounded">
+                                <span>Squeeze Identification</span>
+                                <span class="text-slate-500">Bands within 6-month lowest range</span>
+                            </div>
+                            <div class="flex justify-between items-center p-2 bg-slate-50 dark:bg-slate-900 rounded">
+                                <span>Entry Trigger</span>
+                                <span class="text-slate-500">Close outside upper/lower band</span>
+                            </div>
+                            <div class="flex justify-between items-center p-2 bg-slate-50 dark:bg-slate-900 rounded">
+                                <span>Stop Loss</span>
+                                <span class="text-slate-500">Opposite band or middle line</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="section-divider max-w-4xl mx-auto"></div>
+
+    <!-- PSYCHOLOGY SECTION -->
+    <section id="psychology" class="py-20 px-4 sm:px-6 lg:px-8 bg-white dark:bg-slate-900">
+        <div class="max-w-7xl mx-auto">
+            <div class="flex items-center gap-4 mb-12">
+                <div class="skill-badge text-white px-4 py-2 rounded-lg font-bold text-sm">MINDSET</div>
+                <h2 class="text-4xl font-bold text-slate-900 dark:text-white">Trading Psychology</h2>
+            </div>
+
+            <div class="grid lg:grid-cols-2 gap-12 items-center mb-16">
+                <div>
+                    <h3 class="text-2xl font-bold mb-4">The Psychology of Market Cycles</h3>
+                    <p class="text-slate-600 dark:text-slate-400 mb-6">
+                        Markets are driven by collective human emotion: fear and greed. Understanding the emotional cycle helps you remain objective when others panic or become euphoric.
+                    </p>
+                    
+                    <div class="space-y-4">
+                        <div class="flex items-start gap-4 p-4 bg-green-50 dark:bg-green-900/20 rounded-xl border-l-4 border-green-500">
+                            <i class="fa-solid fa-face-smile text-green-600 text-xl mt-1"></i>
+                            <div>
+                                <h4 class="font-bold text-green-800 dark:text-green-400">Optimism → Euphoria</h4>
+                                <p class="text-sm text-slate-600 dark:text-slate-400">Early trend followers profit. Late entrants buy at peaks. Time to take profits, not enter.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start gap-4 p-4 bg-red-50 dark:bg-red-900/20 rounded-xl border-l-4 border-red-500">
+                            <i class="fa-solid fa-face-frown text-red-600 text-xl mt-1"></i>
+                            <div>
+                                <h4 class="font-bold text-red-800 dark:text-red-400">Fear → Capitulation</h4>
+                                <p class="text-sm text-slate-600 dark:text-slate-400">Mass panic selling creates bottoms. Smart money accumulates. Time to buy, not sell.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="bg-slate-100 dark:bg-slate-800 rounded-2xl p-6 shadow-xl">
+                    <img src="https://kimi-web-img.moonshot.cn/img/ifccd.net/4236b0f8ea4456d0f8b2d28c0ab988f8e7477ecb.jpg" 
+                         alt="Trading Psychology Market Emotions Cycle" 
+                         class="w-full rounded-xl">
+                    <p class="text-xs text-slate-500 mt-3 text-center">Figure 5.1: Wall Street Cheat Sheet - Market Emotions Cycle</p>
+                </div>
+            </div>
+
+            <!-- Trading Rules -->
+            <div class="bg-gradient-to-r from-slate-900 to-slate-800 rounded-3xl p-8 md:p-12 text-white shadow-2xl">
+                <h3 class="text-2xl font-bold mb-8 text-center">The 10 Commandments of Trading</h3>
+                
+                <div class="grid md:grid-cols-2 gap-6">
+                    <div class="flex items-start gap-4 p-4 bg-white/5 rounded-xl backdrop-blur-sm">
+                        <div class="w-8 h-8 rounded-full bg-blue-500 flex items-center justify-center font-bold text-sm flex-shrink-0">1</div>
+                        <div>
+                            <h4 class="font-bold mb-1">Always Use Stop Losses</h4>
+                            <p class="text-sm text-slate-400">Never risk more than your predefined limit. Stops protect capital.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="flex items-start gap-4 p-4 bg-white/5 rounded-xl backdrop-blur-sm">
+                        <div class="w-8 h-8 rounded-full bg-blue-500 flex items-center justify-center font-bold text-sm flex-shrink-0">2</div>
+                        <div>
+                            <h4 class="font-bold mb-1">Trade With The Trend</h4>
+                            <p class="text-sm text-slate-400">Don't fight the market. Trend is your friend until it bends.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="flex items-start gap-4 p-4 bg-white/5 rounded-xl backdrop-blur-sm">
+                        <div class="w-8 h-8 rounded-full bg-blue-500 flex items-center justify-center font-bold text-sm flex-shrink-0">3</div>
+                        <div>
+                            <h4 class="font-bold mb-1">Let Winners Run</h4>
+                            <p class="text-sm text-slate-400">Cut losses quickly, let profits run. Use trailing stops.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="flex items-start gap-4 p-4 bg-white/5 rounded-xl backdrop-blur-sm">
+                        <div class="w-8 h-8 rounded-full bg-blue-500 flex items-center justify-center font-bold text-sm flex-shrink-0">4</div>
+                        <div>
+                            <h4 class="font-bold mb-1">Never Revenge Trade</h4>
+                            <p class="text-sm text-slate-400">Emotional trading after losses leads to disaster. Take a break.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="flex items-start gap-4 p-4 bg-white/5 rounded-xl backdrop-blur-sm">
+                        <div class="w-8 h-8 rounded-full bg-blue-500 flex items-center justify-center font-bold text-sm flex-shrink-0">5</div>
+                        <div>
+                            <h4 class="font-bold mb-1">Keep a Trading Journal</h4>
+                            <p class="text-sm text-slate-400">Document every trade. Review mistakes weekly to improve.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="flex items-start gap-4 p-4 bg-white/5 rounded-xl backdrop-blur-sm">
+                        <div class="w-8 h-8 rounded-full bg-blue-500 flex items-center justify-center font-bold text-sm flex-shrink-0">6</div>
+                        <div>
+                            <h4 class="font-bold mb-1">Don't Overtrade</h4>
+                            <p class="text-sm text-slate-400">Quality over quantity. Wait for A+ setups only.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="flex items-start gap-4 p-4 bg-white/5 rounded-xl backdrop-blur-sm">
+                        <div class="w-8 h-8 rounded-full bg-blue-500 flex items-center justify-center font-bold text-sm flex-shrink-0">7</div>
+                        <div>
+                            <h4 class="font-bold mb-1">Size Positions Correctly</h4>
+                            <p class="text-sm text-slate-400">Risk 1-2% max per trade. Preserve capital for opportunities.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="flex items-start gap-4 p-4 bg-white/5 rounded-xl backdrop-blur-sm">
+                        <div class="w-8 h-8 rounded-full bg-blue-500 flex items-center justify-center font-bold text-sm flex-shrink-0">8</div>
+                        <div>
+                            <h4 class="font-bold mb-1">Have a Trading Plan</h4>
+                            <p class="text-sm text-slate-400">Define entry, exit, and stop before entering. No impulsive trades.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="flex items-start gap-4 p-4 bg-white/5 rounded-xl backdrop-blur-sm">
+                        <div class="w-8 h-8 rounded-full bg-blue-500 flex items-center justify-center font-bold text-sm flex-shrink-0">9</div>
+                        <div>
+                            <h4 class="font-bold mb-1">Don't Chase Trades</h4>
+                            <p class="text-sm text-slate-400">If you missed the entry, wait for pullback. Don't FOMO.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="flex items-start gap-4 p-4 bg-white/5 rounded-xl backdrop-blur-sm">
+                        <div class="w-8 h-8 rounded-full bg-blue-500 flex items-center justify-center font-bold text-sm flex-shrink-0">10</div>
+                        <div>
+                            <h4 class="font-bold mb-1">Continuous Learning</h4>
+                            <p class="text-sm text-slate-400">Markets evolve. Study daily. Adapt or perish.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-slate-900 text-slate-400 py-12 px-4 border-t border-slate-800">
+        <div class="max-w-7xl mx-auto grid md:grid-cols-4 gap-8">
+            <div>
+                <div class="flex items-center gap-2 mb-4">
+                    <div class="w-8 h-8 bg-gradient-to-br from-blue-500 to-purple-600 rounded-lg flex items-center justify-center">
+                        <i class="fa-solid fa-chart-line text-white text-sm"></i>
+                    </div>
+                    <span class="text-white font-bold">MasterTrader Pro</span>
+                </div>
+                <p class="text-sm">Comprehensive trading education from beginner to professional levels.</p>
+            </div>
+            
+            <div>
+                <h4 class="text-white font-bold mb-4">Education</h4>
+                <ul class="space-y-2 text-sm">
+                    <li><a href="#beginner" class="hover:text-white transition-colors">Beginner</a></li>
+                    <li><a href="#intermediate" class="hover:text-white transition-colors">Intermediate</a></li>
+                    <li><a href="#advanced" class="hover:text-white transition-colors">Advanced</a></li>
+                    <li><a href="#professional" class="hover:text-white transition-colors">Professional</a></li>
+                </ul>
+            </div>
+            
+            <div>
+                <h4 class="text-white font-bold mb-4">Tools</h4>
+                <ul class="space-y-2 text-sm">
+                    <li><a href="#" class="hover:text-white transition-colors">Position Calculator</a></li>
+                    <li><a href="#" class="hover:text-white transition-colors">Risk Manager</a></li>
+                    <li><a href="#" class="hover:text-white transition-colors">Journal</a></li>
+                </ul>
+            </div>
+            
+            <div>
+                <h4 class="text-white font-bold mb-4">Disclaimer</h4>
+                <p class="text-xs leading-relaxed">
+                    Trading involves substantial risk of loss. Past performance is not indicative of future results. 
+                    Always conduct your own research and never trade with money you cannot afford to lose.
+                </p>
+            </div>
+        </div>
+        <div class="max-w-7xl mx-auto mt-8 pt-8 border-t border-slate-800 text-center text-xs">
+            © 2024 MasterTrader Pro. Educational purposes only.
+        </div>
+    </footer>
+
+    <script>
+        // Risk/Reward Calculator
+        function calculateRR() {
+            const entry = parseFloat(document.getElementById('calcEntry').value);
+            const stop = parseFloat(document.getElementById('calcStop').value);
+            const target = parseFloat(document.getElementById('calcTarget').value);
+            const resultEl = document.getElementById('rrResult');
+            
+            if (!entry || !stop || !target) {
+                resultEl.textContent = '--';
+                resultEl.className = 'text-2xl font-bold text-slate-400';
+                return;
+            }
+            
+            const risk = Math.abs(entry - stop);
+            const reward = Math.abs(target - entry);
+            const ratio = (reward / risk).toFixed(2);
+            
+            resultEl.textContent = '1:' + ratio;
+            
+            if (ratio >= 2) {
+                resultEl.className = 'text-2xl font-bold text-green-600 dark:text-green-400';
+            } else if (ratio >= 1) {
+                resultEl.className = 'text-2xl font-bold text-yellow-600 dark:text-yellow-400';
+            } else {
+                resultEl.className = 'text-2xl font-bold text-red-600 dark:text-red-400';
+            }
+        }
+
+        // Smooth scroll for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Intersection Observer for fade-in animations
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, observerOptions);
+
+        // Observe all pattern cards
+        document.querySelectorAll('.pattern-card').forEach((el, index) => {
+            el.style.opacity = '0';
+            el.style.transform = 'translateY(20px)';
+            el.style.transition = `opacity 0.6s ease ${index * 0.1}s, transform 0.6s ease ${index * 0.1}s`;
+            observer.observe(el);
+        });
+    </script>
+</body>
+</html>
